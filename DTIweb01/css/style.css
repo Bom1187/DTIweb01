@@ -1,0 +1,30 @@
+.wow{
+    color: red;
+    display: block;
+    text-align: center;
+}
+
+img{
+    width: 150px;
+    height: 150px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+button{
+    display: block;
+    margin: auto;
+    background: green;
+    padding:  15px;
+    color: white;
+}
+
+button:hover{
+    background: red;
+}
+
+span{
+    font-size: 25px;
+    font-weight: bold;
+}

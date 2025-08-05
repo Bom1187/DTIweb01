@@ -9,19 +9,28 @@
     <meta name="keywords" content="Web Mobile Desktop AI Developer" />
     <meta name="author" content="DTI-SAU" />
     <title>Piputtanachi WebDev 2025</title>
-    <link rel="shortcut icon" href="./images/favicon.png" type="image/x-icon" />
+    <link rel="shortcut icon" href="./images/logo.png" type="image/x-icon" />
+    <style>
+        h1{
+            color: #654564 ;
+        }
+        hr{
+            width: 75%;
+        }
+    </style>
+    <link rel="stylesheet" href="./css/style.css" />
   </head>
   <body>
     <div>
       <img src="./images/favicon.png" alt="Icon" />
     </div>
     <div>
-      <h1>พิพัฒนชัย สมหวัง</h1>
-      <span> Web Developer </span>
+      <h1 style="text-align: center;">พิพัฒนชัย สมหวัง</h1>
+      <span class="wow"> Web Developer </span>
     </div>
     <hr />
     <div>
-      <p>
+      <p class="wow">
         Lorem ipsum, dolor sit amet consectetur adipisicing elit. Illum amet,
         nesciunt quas saepe accusantium id? Qui excepturi eligendi optio illum
         tempora. Nostrum libero nesciunt illo totam, ipsum deleniti
@@ -29,5 +38,22 @@
       </p>
     </div>
     <hr/>
+    <button onclick="showWelcome()">
+        Click Me
+    </button>
+    <hr/>
+    <button onclick="showByeBye()">
+        Click You
+    </button>
+    <script>
+/**
+ * Displays a welcome message in an alert dialog.
+ */
+
+        function showWelcome(){
+            alert("Welcome to DTI-SAU")
+        }
+    </script>
+    <script src="./js/script.js"></script>
   </body>
 </html>
